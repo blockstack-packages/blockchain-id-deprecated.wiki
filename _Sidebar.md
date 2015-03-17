@@ -9,6 +9,7 @@
   * [[User Profiles v2]] (current)
   * [[User Profiles v3]] (future)
 * [[Verifications]]
+* [[Web of Trust]]
 * Blockchains
   * [[Namecoin]]
   * [[Blockstore]]
