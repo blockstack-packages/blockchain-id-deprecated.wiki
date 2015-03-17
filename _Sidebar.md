@@ -12,5 +12,7 @@
   * [[User Profiles v2]] (current)
   * [[User Profiles v3]] (future)
 * [[Verifications]]
-* [[Authentication]]
 * [[FAQ]]
+* Proposals
+  * [[Authentication]]
+  * [[Signed + Hosted Data]]
