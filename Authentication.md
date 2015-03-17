@@ -32,8 +32,12 @@ Step 3 above involves Alice receiving a push notification on the auth app on her
 
 ### Verifying Auth Requests
 
-1. the signing app reviews the signed auth request and determines the public key that signed it.
+1. the signing app reviews the signed auth request and determines the public key of the signer
 1. the signing app looks up the public key in the blockchain and determines the identity of the app that corresponds to that public key
-1. the signing app shows the user the profile information associated with the public key (including the name of the app and the app's image)
+1. the signing app shows the user the profile information associated with the public key (including the name of the app and the app's image) in order to give user confidence in the app that it's about to log into
 
 ### Verifying Auth Responses
+
+1. the protected app reviews the signed auth response and determines the public key of the signer
+1. the protected app looks up the username of the original user that attempted to log in and checks to make sure that the signing public key is one of the user's authorized keys
+1. the protected app briefly displays the user's digital passport to demonstrate to the user that he/she was properly authenticated and the app knows who he/she is
