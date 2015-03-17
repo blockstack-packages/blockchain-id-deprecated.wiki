@@ -15,4 +15,4 @@
 * [[FAQ]]
 * Proposals
   * [[Authentication]]
-  * [[Signed + Hosted Data]]
+  * [[Signed and Hosted Data]]
