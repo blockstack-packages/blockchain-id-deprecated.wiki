@@ -1,7 +1,9 @@
 ## Digital Passport Wiki
 * [[Home]]
 * [[Protocol Design]]
-* [[Blockchains]]
+* Blockchains
+  * [[Namecoin]]
+  * [[Blockstore]]
 * [[Usernames]]
 * [[Profile Specifications]]
 * [[Verifications]]
