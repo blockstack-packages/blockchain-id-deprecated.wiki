@@ -19,6 +19,7 @@ From this, we can conclude that the person in possession of the social media acc
 ### Domain Verifications
 
 To verify a domain, link to your domain from your digital passport and include the verification message in either:
+
 1. a TXT entry in your DNS records
 1. a file in the root directory of your site
 
