@@ -2,19 +2,11 @@
 
 Each social media account that a user specifies must include both a username and a verification proof.
 
-The data is structured like so:
-
-<pre>{
-    "type": "twitter",
-    "username": "fredwilson",
-    "proofUrl": "https://twitter.com/fredwilson/status/533040726146162689"
-}</pre>
-
-Note that in the case of this twitter proof, the proof object includes a url to a tweet that only the user could have produced.
+In each social media proof, the proof object includes a url to a tweet that only the user could have produced.
 
 In that tweet is a verification message that shows the user publicly proclaiming ownership of their username.
 
-From this, we can conclude that the person in possession of the twitter account is in fact the same person as the person in possession of the username.
+From this, we can conclude that the person in possession of the social media account is in fact the same person as the person in possession of the username.
 
 #### Verification Proof Messages
 
