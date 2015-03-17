@@ -4,14 +4,14 @@
 
 * [[Home]]
 * [[Protocol Design]]
-* Blockchains
-  * [[Namecoin]]
-  * [[Blockstore]]
 * [[Usernames]]
 * Data Specifications
   * [[User Profiles v2]] (current)
   * [[User Profiles v3]] (future)
 * [[Verifications]]
+* Blockchains
+  * [[Namecoin]]
+  * [[Blockstore]]
 * [[FAQ]]
 * Proposals
   * [[Authentication]]
