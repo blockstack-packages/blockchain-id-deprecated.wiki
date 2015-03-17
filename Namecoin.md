@@ -1,23 +1,21 @@
-### Usernames
+### Username Specifications
 
 Namecoin allows all ascii characters for its key-value entries, but the username specifications for this protocol only allow for lowercase letters, numbers, and underscores, so make sure you only use those characters in usernames. Names with all other characters will be ignored by crawlers.
 
-### Key-value Entries
-
-#### Registering username/profile pairs as key-value entries in Namecoin
+### Registering username/profile pairs as key-value entries
 
 You'll need either a desktop Namecoin client [(Namecoin-Qt)](http://namecoin.info/?p=download) or a UNIX Namecoin daemon. Instructions for building namecoind from source are [here](build-debian.md). Once you have a running version of either Namecoin-Qt or namecoind you will need to buy some namecoins (from exchanges like [Kraken](http://kraken.com) or [BTC-e](http://btc-e.com)) and send them to yourself. Now you're ready to register new names.
 
 1. issue a "name new" with the key (the username with "u/" prepended)
 2. issue a "name first update" with the chunked profile
 
-#### "Name new" operations
+### "Name new" operations
 
 The "name new" operation is the first operation required to register a key-value pair on Namecoin (and by extension, a username/profile pair in accordance with the ONS protocol). This is the operation that communicates intent to register and use a given name. Without "name first update," however, the name registration is not complete.
 
 Current cost: 0.01 NMC
 
-#### "Name first update" operations
+### "Name first update" operations
 
 After the "name new" operation is complete, the "name first update" operation completes the name registration.
 
