@@ -16,6 +16,18 @@
 |auth       |object  |"method", "url"              |                                      |
 |v          |string  |                             |the version number of the specs being used |
 
+### Identity Verification Proofs
+
+Each social media account that a user specifies must include both a username and a verification proof.
+
+The data is structured like so:
+
+<pre>{
+    "type": "twitter",
+    "username": "fredwilson",
+    "proofUrl": "https://twitter.com/fredwilson/status/533040726146162689"
+}</pre>
+
 ### Examples
 
 #### +ryanshea
