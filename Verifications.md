@@ -1,8 +1,8 @@
-## Identity Verification Proofs
+### Identity Verifications
 
 You can verify another identity and link it to your digital passport by producing a message with that identity and making it publicly available.
 
-#### Verification Proof Message Format
+##### Verification Message Format
 
 <pre>Verifying my digital passport. My username is +fredwilson.</pre>
 
@@ -18,8 +18,16 @@ From this, we can conclude that the person in possession of the social media acc
 
 ### Domain Verifications
 
+To verify a domain, link to your domain from your digital passport and include the verification message in either:
+1. a TXT entry in your DNS records
+1. a file in the root directory of your site
+
 ### Public Key Verifications
 
-#### PGP Key Verifications
+##### PGP Key Verifications
 
-#### Bitcoin Address Verifications
+To verify a PGP key, sign the verification message with your PGP key and link to it from your digital passport.
+
+##### Bitcoin Address Verifications
+
+To verify a Bitcoin address key, sign the verification message with your Bitcoin address's public key and link to it from your digital passport.
