@@ -29,3 +29,11 @@ Step 3 above involves Alice receiving a push notification on the auth app on her
 1. the user's signing app then delivers the response to the protected app's request (the auth request includes instructions for return delivery, e.g. a POST request to a given response URL)
 1. the protected app, connected via web sockets to a server receiving the POST requests, receives the response to the auth request
 1. the protected app analyzes the auth response - if it includes an affirmation message that was signed by a private key that corresponds to one of the public keys listed in the user's profile, then the user is logged in - otherwise, the user is denied entry
+
+### Verifying Auth Requests
+
+1. the signing app reviews the signed auth request and determines the public key that signed it.
+1. the signing app looks up the public key in the blockchain and determines the identity of the app that corresponds to that public key
+1. the signing app shows the user the profile information associated with the public key (including the name of the app and the app's image)
+
+### Verifying Auth Responses
