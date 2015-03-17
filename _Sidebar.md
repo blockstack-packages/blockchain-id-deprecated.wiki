@@ -1,6 +1,6 @@
 ## Digital Passport Wiki
 
-![Digital passport logo](https://avatars0.githubusercontent.com/u/11063053?v=3&s=200)
+![Digital passport logo](https://avatars0.githubusercontent.com/u/11063053?v=3&s=100)
 
 * [[Home]]
 * [[Protocol Design]]
