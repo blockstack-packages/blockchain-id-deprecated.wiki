@@ -5,7 +5,9 @@
   * [[Namecoin]]
   * [[Blockstore]]
 * [[Usernames]]
-* [[Profile Specifications]]
+* Data Specifications
+  * [[User Profiles v2]] (current)
+  * [[User Profiles v3]] (future)
 * [[Verifications]]
 * [[Authentication]]
 * [[FAQ]]
