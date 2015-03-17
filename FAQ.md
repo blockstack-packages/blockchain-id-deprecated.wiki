@@ -52,21 +52,57 @@ Verification occurs in a completely publicly audit-able way. If one were to veri
 
 #### How does the blockchain validate a digital passport?
 
+1. A public/private keypair is allowed to register a globally unique username if it hasn't been registered before.
+2. The keypair that owns the username is uniquely allowed to associate data with it and update that data.
+3. Whoever has exclusive access to the private key is the owner of the digital passport.
+
 #### Can any blockchain be used?
+
+Yes, any blockchain that supports the embedding of data can be used with this protocol. That said, for users and software to be able to talk to one another and speak the same language, they all need to be on the same blockchain. This is why it's valuable for everyone to agree on a given blockchain and stick with it.
 
 #### Why build on one blockchain over another?
 
-#### Why don't you require PGP keys for each user?
+One should build on the blockchain that everyone is building on top of. See above.
+
+#### Why doesn't the protocol require PGP keys for each user?
+
+The cryptographic "owner" (or custodian) of a digital passport/username/identity is an ECDSA keypair.
+
+Because all identities have a keypair, PGP keys are not required for strong cryptographic identity.
 
 #### Why don't you require profile updates to be signed with a PGP key?
 
+All updates are signed with the cryptographic owner's ECDSA key. Thus, PGP signatures would be redundant.
+
 #### Why don't you require social account verification messages to be signed with a PGP key?
+
+This is optional, but only may provide a modest increase in security and greatly increases the complexity.
+
+The social account needs to be two-way linked to the username, not the PGP key.
 
 #### Why don't you include the transaction hash/ID of the registration in the social account verification messages?
 
+This is an option that we're considering. This would be helpful for SPV wallets to verify identities. That said, it is not necessary for non-SPV solutions.
+
 #### Doesn't embedding profile data in the blockchain contribute to blockchain bloat?
 
+Yes it does. That said, with Namecoin the amount of data being embedded per user is very small (on the order of 0.5KB). Even better, with Blockstore the data is not embedded in the blockchain - only the hash is embedded and the full data is stored in a DHT.
+
 #### Isn't it concerning that profile data is stored in the blockchain for everyone to see?
+
+Only public information (like name and twitter handle) is stored in the blockchain.
+
+#### Will the protocol support private data containers?
+
+Yes, support for this will be added at some point. Private information is an important component of identity.
+
+#### Will the protocol support reputation?
+
+Yes, reputation is an important component of identity.
+
+#### Will the protocol support web of trust verifications?
+
+Yes, this will be added in soon.
 
 #### Can you verify domain names?
 
