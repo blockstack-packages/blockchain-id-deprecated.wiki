@@ -70,14 +70,26 @@ Verification occurs in a completely publicly audit-able way. If one were to veri
 
 #### Can you verify domain names?
 
+Yes, this will be added soon.
+
 #### Can you verify bitcoin addresses?
+
+Yes, this will be added soon.
 
 #### Can you verify PGP keys?
 
+Yes. This will be added soon.
+
 #### Can you verify email addresses and phone numbers?
+
+Unfortunately, it's not possible to do this in a publicly audit-able way. Yes, companies could verify for themselves.
 
 #### Isn't it bad for privacy to support static bitcoin addresses for payments?
 
 #### Isn't username squatting going to be a big problem?
 
+While squatting is annoying, we don't see it as a roadblock. There are hundreds of millions of accounts on twitter and twitter functions perfectly fine with such a high number of registered usernames. You'd be surprised by how many possible usernames there are and how creative people can get. Yes, most users will miss out on their first name, but they should still be able to find a name that they like.
 
+#### Can I contribute?
+
+Of course!
