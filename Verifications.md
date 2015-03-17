@@ -1,4 +1,4 @@
-### Identity Verification Proofs
+## Identity Verification Proofs
 
 You can verify another identity and link it to your digital passport by producing a message with that identity and making it publicly available.
 
