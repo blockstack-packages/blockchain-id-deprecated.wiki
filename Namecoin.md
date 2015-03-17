@@ -1,3 +1,7 @@
+### Usernames
+
+Namecoin allows all ascii characters for its key-value entries, but the username specifications for this protocol only allow for lowercase letters, numbers, and underscores, so make sure you only use those characters in usernames. Names with all other characters will be ignored by crawlers.
+
 ### Key-value Entries
 
 #### Registering username/profile pairs as key-value entries in Namecoin
