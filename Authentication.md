@@ -41,3 +41,4 @@ Step 3 above involves Alice receiving a push notification on the auth app on her
 1. the protected app reviews the signed auth response and determines the public key of the signer
 1. the protected app looks up the username of the original user that attempted to log in and checks to make sure that the signing public key is one of the user's authorized keys
 1. the protected app briefly displays the user's digital passport to demonstrate to the user that he/she was properly authenticated and the app knows who he/she is
+1. the protected app logs the user in
