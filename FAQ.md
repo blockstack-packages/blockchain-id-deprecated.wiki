@@ -2,17 +2,31 @@
 
 #### What is a digital passport?
 
+-
+
 #### How is a digital passport registered?
+
+-
 
 #### Where is a digital passport stored?
 
+-
+
 #### What are digital passport providers?
+
+-
 
 #### Can I transfer my digital passport from one provider or device to another?
 
+-
+
 #### Where can I view my digital passport?
 
+-
+
 #### Where can I view other people's digital passports?
+
+-
 
 #### What happens if I lose my digital passport?
 
