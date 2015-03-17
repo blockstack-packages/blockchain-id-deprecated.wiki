@@ -12,9 +12,9 @@ The data is structured like so:
 
 Note that in the case of this twitter proof, the proof object includes a url to a tweet that only the user could have produced.
 
-In that tweet is a verification message that shows the user publicly proclaiming ownership of their openname username.
+In that tweet is a verification message that shows the user publicly proclaiming ownership of their username.
 
-From this, we can conclude that the person in possession of the twitter account is in fact the same person as the person in possession of the openname username.
+From this, we can conclude that the person in possession of the twitter account is in fact the same person as the person in possession of the username.
 
 #### Verification Proof Messages
 
