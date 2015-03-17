@@ -1,6 +1,6 @@
 ## Digital Passport Wiki
 * [[Home]]
-* [[Protocol Layers]]
+* [[Design]]
 * [[Blockchains]]
 * [[Usernames]]
 * [[Profile Specifications]]
