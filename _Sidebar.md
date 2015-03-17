@@ -5,7 +5,7 @@
 * [[Home]]
 * [[Protocol Design]]
 * [[Usernames]]
-* Data Specifications
+* Data Schema
   * [[User Profiles v2]] (current)
   * [[User Profiles v3]] (future)
 * [[Verifications]]
