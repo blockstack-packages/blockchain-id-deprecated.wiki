@@ -15,5 +15,4 @@
 * [[FAQ]]
 * Proposals
   * [[Authentication]]
-  * [[Signed and Hosted Data]]
   * [[Web of Trust]]
