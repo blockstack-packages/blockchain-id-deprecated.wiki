@@ -37,7 +37,7 @@ Alice is presented with a challenge message to sign. She signs it in her bitcoin
 1. the library issues a call to the blockchain for the user's preferred auth type and auth details
 1. the auth request is routed to the user
 1. the user reviews the auth request on an app/site (the signing app) and confirms or denies the request, signing an appropriate message to prove the action chosen
-1. the user's signing app then delivers the response to the protected app's request (the auth request includes instructions for return delivery, e.g. a POST request to a given response URL)
+1. the user's signing app delivers the response to the protected app's request (the auth request includes instructions for return delivery, e.g. a POST request to a given response URI)
 1. the protected app, connected via web sockets to a server receiving the POST requests, receives the response to the auth request
 1. the protected app analyzes the auth response - if it includes an affirmation message that was signed by a private key that corresponds to one of the public keys listed in the user's profile, then the user is logged in - otherwise, the user is denied entry
 
