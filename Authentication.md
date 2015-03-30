@@ -75,7 +75,9 @@ The protected app produces and signs an auth request message, then dispatches it
 
 ##### Example
 
-`digitalpassport://?hostname=&responseURI=&userPassname=&appName=&appImageURI=&signature=`
+```
+digitalpassport://?hostname=&responseURI=&userPassname=&appName=&appImageURI=&signature=
+```
 
 ##### Alternative request format
 
@@ -83,7 +85,9 @@ Instead of providing an hostname, response URI, app name and app image URI, an a
 
 ##### Example
 
-`digitalpassport://?appPassname=&userPassname=&signature=`
+```
+digitalpassport://?appPassname=&userPassname=&signature=
+```
 
 ### Auth Response Format
 
