@@ -1,4 +1,4 @@
-### Ideas for apps to build on top of Passname / Digital Passport
+### App Ideas
 
 #####  publicly-audit-able voting app
 
