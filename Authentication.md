@@ -35,8 +35,7 @@ Alice is presented with a challenge message to sign. She signs it in her bitcoin
 1. the app with auth (the protected app) loads a library that generates the login form
 1. the user types the username into the form and clicks submit
 1. the library issues a call to the blockchain for the user's preferred auth type and auth details
-1. if the auth type is "OAuth" and an auth URL is specified, an OAuth redirect is initiated and the user is taken to their auth page to receive the auth request
-1. if the auth type is "notification" and an auth URL is specified, the library issues a POST request to the auth URL and the auth request is routed to the user via an app push notification on their mobile device
+1. the auth request is routed to the user
 1. the user reviews the auth request on an app/site (the signing app) and confirms or denies the request, signing an appropriate message to prove the action chosen
 1. the user's signing app then delivers the response to the protected app's request (the auth request includes instructions for return delivery, e.g. a POST request to a given response URL)
 1. the protected app, connected via web sockets to a server receiving the POST requests, receives the response to the auth request
