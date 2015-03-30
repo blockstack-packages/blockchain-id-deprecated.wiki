@@ -95,17 +95,27 @@ Instead of providing an hostname, response URI, app name and app image URI, an a
 
 + requested user info
 
-### Inter-App Communication
+### Response Routing
 
-Response routing from a browser auth extension to a desktop web protected app requires the protected app to have either an API endpoint or a form to submit.
+##### Browser auth extension to desktop web protected app
 
-Response routing from an auth website to a desktop web protected app requires the protected app to have either a redirect endpoint to receive the response (in query parameters or POST data parameters) or an API endpoint to receive the response outside of a normal redirect.
+The protected app is required to have either an API endpoint or a form to submit
 
-Response routing from a mobile auth app to a mobile web protected app requires the protected app to have either a redirect endpoint to receive the response (in query parameters or POST data parameters) or an API endpoint to receive the response outside of a normal redirect.
+##### Auth website to desktop web protected app
 
-Response routing from a mobile auth app to a desktop web protected app requires the protected desktop app to have an API endpoint to receive the auth response.
+The protected app is required to have either a redirect endpoint to receive the response (in query parameters or POST data parameters) or an API endpoint to receive the response outside of a normal redirect.
 
-Response routing from a mobile auth app to a mobile protected app requires the protected app to have either an API endpoint or a deep-linking handler in the SDK.
+##### Mobile auth app to mobile web protected app
+
+The protected app is required to have either a redirect endpoint to receive the response (in query parameters or POST data parameters) or an API endpoint to receive the response outside of a normal redirect.
+
+##### Mobile auth app to desktop web protected app
+
+The protected desktop app is required to have an API endpoint to receive the auth response.
+
+##### Mobile auth app to mobile protected app
+
+The protected app is required to have either an API endpoint or a deep-linking handler in the SDK.
 
 ### SDK Details
 
