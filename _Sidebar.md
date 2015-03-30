@@ -16,3 +16,6 @@
 * Proposals
   * [[Authentication]]
   * [[Web of Trust]]
+* Developers
+  * [[Contributors]]
+  * [[App Developers]]
