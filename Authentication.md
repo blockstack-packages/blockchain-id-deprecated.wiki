@@ -20,7 +20,7 @@ Alice is deep-link redirected to her auth app. She then approves the request on 
 
 Alice receives a push notification on the auth app on her device. It is routed through her auth provider which powers the push notifications for her auth app. She reviews the auth request, approves it, and is logged in.
 
-#### Desktop Login w/ Browser App
+#### Desktop Login w/ Browser Extension
 
 If the app requires no data, Alice is simply logged in. Otherwise, Alice is shown a view where she approves the request and is logged in.
 
@@ -32,24 +32,73 @@ Alice is presented with a challenge message to sign. She signs it in her bitcoin
 
 ### Auth Mechanics
 
-1. the app with auth (the protected app) loads a library that generates the login form
+1. the app with a login view (the protected app) loads a library that generates the login form
 1. the user types the username into the form and clicks submit
-1. the library issues a call to the blockchain for the user's preferred auth type and auth details
-1. the auth request is routed to the user
-1. the user reviews the auth request on an app/site (the signing app) and confirms or denies the request, signing an appropriate message to prove the action chosen
-1. the user's signing app delivers the response to the protected app's request (the auth request includes instructions for return delivery, e.g. a POST request to a given response URI)
-1. the protected app, connected via web sockets to a server receiving the POST requests, receives the response to the auth request
-1. the protected app analyzes the auth response - if it includes an affirmation message that was signed by a private key that corresponds to one of the public keys listed in the user's profile, then the user is logged in - otherwise, the user is denied entry
+1. the protected app issues a call to the blockchain for the user's preferred auth type and auth details
+1. the protected app routes the auth request to the user
+1. the user reviews the auth request (the authentication app) and confirms or denies the request, signing an appropriate message to indicate the action chosen
+1. the user's authentication app delivers the response to the protected app's request
+1. the protected app receives the response to the auth request
+1. the protected app analyzes the auth response, then if the response includes a valid affirmation message, the user is logged in; otherwise, the user is denied entry
 
 ### Verifying Auth Requests
 
-1. the signing app reviews the signed auth request and determines the public key of the signer
+1. the signing app reviews the signed auth request and determines the public key of the protected app
+1. the signing 
 1. the signing app looks up the public key in the blockchain and determines the identity of the app that corresponds to that public key
 1. the signing app shows the user the profile information associated with the public key (including the name of the app and the app's image) in order to give user confidence in the app that it's about to log into
 
 ### Verifying Auth Responses
 
 1. the protected app reviews the signed auth response and determines the public key of the signer
-1. the protected app looks up the username of the original user that attempted to log in and checks to make sure that the signing public key is one of the user's authorized keys
+1. the protected app looks up the username of the original user that attempted to log in and checks to make sure that the public key of the signing keypair is one of the user's authorized keys
 1. the protected app briefly displays the user's digital passport to demonstrate to the user that he/she was properly authenticated and the app knows who he/she is
 1. the protected app logs the user in
+
+### Auth Request Format
+
+The protected app produces and signs an auth request message, then dispatches it to the signing app.
+
+##### Auth request required info:
+
++ app domain
++ response URI
++ user username
++ signature
+
+##### Auth request optional info:
+
++ app name
++ app image URI
++ timestamp
+
+##### Example
+
+`digitalpassport://?hostname=&responseURI=&username=&signature=`
+
+### Auth Response Format
+
+##### Auth response required info:
+
++ signature
+
+##### Auth response optional info:
+
++ requested user info
++ timestamp
+
+### Inter-App Communication
+
+Response routing from a browser auth extension to a desktop web protected app requires the protected app to have either an API endpoint or a form to submit.
+
+Response routing from an auth website to a desktop web protected app requires the protected app to have either a redirect endpoint to receive the response (in query parameters or POST data parameters) or an API endpoint to receive the response outside of a normal redirect.
+
+Response routing from a mobile auth app to a mobile web protected app requires the protected app to have either a redirect endpoint to receive the response (in query parameters or POST data parameters) or an API endpoint to receive the response outside of a normal redirect.
+
+Response routing from a mobile auth app to a desktop web protected app requires the protected desktop app to have an API endpoint to receive the auth response.
+
+Response routing from a mobile auth app to a mobile protected app requires the protected app to have either an API endpoint or a deep-linking handler in the SDK.
+
+### SDK Details
+
+The front-end SDK should be connected to the auth API endpoint via web sockets.
