@@ -61,20 +61,29 @@ The protected app produces and signs an auth request message, then dispatches it
 
 ##### Auth request required info:
 
-+ app domain
++ host name (app domain)
 + response URI
-+ user username
++ user passname
 + signature
+
+*Note: The user passname is included to communicate the app's intent/request to login a particular user. Keep in mind that some auth apps may have multiple identities.*
 
 ##### Auth request optional info:
 
 + app name
 + app image URI
-+ timestamp
 
 ##### Example
 
-`digitalpassport://?hostname=&responseURI=&username=&signature=`
+`digitalpassport://?hostname=&responseURI=&userPassname=&appName=&appImageURI=&signature=`
+
+##### Alternative request format
+
+Instead of providing an hostname, response URI, app name and app image URI, an app can provide an app passname, which the client can then use to lookup information about the app in the blockchain. This ensures that a given app has a consistent identity and doesn't try to send different information to different users. It also allows apps to verify domains, Twitter accounts, and Facebook accounts to provide additional trust.
+
+##### Example
+
+`digitalpassport://?appPassname=&userPassname=&signature=`
 
 ### Auth Response Format
 
@@ -85,7 +94,6 @@ The protected app produces and signs an auth request message, then dispatches it
 ##### Auth response optional info:
 
 + requested user info
-+ timestamp
 
 ### Inter-App Communication
 
