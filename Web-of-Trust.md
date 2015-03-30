@@ -1,1 +1,1 @@
-web of trust
+Users vouch for one another. They sign messages proving this vouching took place. This forms a web of trust.
