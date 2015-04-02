@@ -4,9 +4,11 @@ You can verify another identity and link it to your digital passport by producin
 
 ##### Verification Message Format
 
-<pre>Verifying my digital passport. My username is +fredwilson.</pre>
+<pre>Verifying I am +fredwilson on my digital passport.</pre>
 
 ### Social Media Account Verifications
+
+![Account verifications diagram](https://s3.amazonaws.com/onename-docs/account-verifications.png)
 
 Each social media account that a user specifies must include both a username and a verification proof.
 
