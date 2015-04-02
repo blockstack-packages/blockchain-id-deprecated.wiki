@@ -4,7 +4,7 @@ You can verify another identity and link it to your digital passport by producin
 
 ##### Verification Message Format
 
-<pre>Verifying I am +fredwilson on my digital passport.</pre>
+<pre>Verifying I am +naval on my digital passport.</pre>
 
 ### Social Media Account Verifications
 
