@@ -1,4 +1,4 @@
-Your digital passport is your digital self & a new form of secure, convenient identification.
+Your digital passport is your digital self and a new form of secure, convenient identification.
 
 At first, you'll be able to present your digital passport when logging into applications, and eventually you'll be able to use it when asked to present identification in an in-person context (as you would with a passport or driver's license).
 
