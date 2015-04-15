@@ -44,7 +44,6 @@ Alice is presented with a challenge message to sign. She signs it in her bitcoin
 ### Verifying Auth Requests
 
 1. the signing app reviews the signed auth request and determines the public key of the protected app
-1. the signing 
 1. the signing app looks up the public key in the blockchain and determines the identity of the app that corresponds to that public key
 1. the signing app shows the user the profile information associated with the public key (including the name of the app and the app's image) in order to give user confidence in the app that it's about to log into
 
