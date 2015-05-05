@@ -6,6 +6,6 @@ In the middle is the blockchain name system, which is responsible for resolving 
 
 At the top is the passcard identity layer. Passcards refer to user identities and how they are represented, whether that be visually or in raw data format.
 
-### Protocol Layers
-
 ![protocol layers](https://raw.githubusercontent.com/namesystem/namesystem/master/images/protocol-layers-diagram-1.png)
+
+Protocol Layers Diagram
