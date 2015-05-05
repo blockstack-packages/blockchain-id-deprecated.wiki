@@ -10,7 +10,7 @@ Next, you fill out the information in your passcard (only what you feel comforta
 
 After that, you can verify your social media accounts, your website, and who you are in real life.
 
-Great, now your passport is ready. You can use it to login to applications, and you can share it with others as your website, about page, or digital representation of yourself.
+Great, now your passcard is ready. You can use it to login to applications, and you can share it with others as your website, about page, or digital representation of yourself.
 
 ### Security
 
