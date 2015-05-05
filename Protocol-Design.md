@@ -9,3 +9,4 @@ At the top is the passcard identity layer. Passcards refer to user identities an
 ### Protocol Layers
 
 ![protocol layers](https://s3.amazonaws.com/onename-docs/protocol-layers.png)
+https://www.dropbox.com/s/lf9brajngkyu786/protocol-layers-diagram-1.png?dl=0
