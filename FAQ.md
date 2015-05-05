@@ -1,60 +1,60 @@
 ### Basic Questions
 
-#### What is a digital passport?
+#### What is a passcard?
 
-Your digital passport is your digital self and a new form of secure, convenient identification.
+Your passcard is your digital self and a new form of secure, convenient identification.
 
-#### How is a digital passport registered?
+#### How is a passcard registered?
 
-First, you go to a digital passport provider and sign up. Next, you fill out the information in your digital passport (only what you feel comfortable including). After that, you can verify your social media accounts, your website, and who you are in real life.
+First, you go to a passcard provider and sign up. Next, you fill out the information in your passcard (only what you feel comfortable including). After that, you can verify your social media accounts, your website, and who you are in real life.
 
-#### What are digital passport providers?
+#### What are passcard registrars?
 
-Digital passport providers are services that help users register a digital passport.
+Passcard registrars are services that help users register a passcard.
 
-#### Where is a digital passport stored?
+#### Where is a passcard stored?
 
-Digital passports are securely encrypted and then stored across a secure network of computers (also called the blockchain). When you open your device and login to your account, the key on your device taps into the secure network and loads your digital passport instantly.
+Passcards are securely encrypted and then stored across a secure network of computers (also called the blockchain). When you open your device and login to your account, the key on your device taps into the secure network and loads your passcard instantly.
 
-#### Can I transfer my digital passport from one provider or device to another?
+#### Can I transfer my passcard from one provider or device to another?
 
 Yes.
 
-#### Where can I view my digital passport?
+#### Where can I view my passcard?
 
-You can view your digital passport, or those of anyone else, on any profile gallery. Think of galleries like beautiful phonebooks with profile images and more information.
+You can view your passcard, or those of anyone else, on any profile gallery. Think of galleries like beautiful phonebooks with profile images and more information.
 
-#### Where can I view other people's digital passports?
+#### Where can I view other people's passcards?
 
 See above.
 
-#### What happens if I lose my digital passport?
+#### What happens if I lose my passcard?
 
-If you lose the device with access to your digital passport, you can always recover it with the backup instructions that your digital passport provider gave to you. There are usually many mechanisms in place to ensure that if your passport is lost, you can still recover it. Of course, if all the mechanisms fail, there is nothing you can do, but it very, very rarely comes to that.
+If you lose the device with access to your passcard, you can always recover it with the backup instructions that your passcard registrar gave to you. There are usually many mechanisms in place to ensure that if your passcard is lost, you can still recover it. Of course, if all the mechanisms fail, there is nothing you can do, but it very, very rarely comes to that.
 
-#### Can my digital passport be stolen?
+#### Can my passcard be stolen?
 
-Unfortunately, yes. That's why it's important to safeguard the device that your digital passport is stored on. That said, digital passport providers typically provide really strong mechanisms for preventing theft, so you shouldn't run into problems.
+Unfortunately, yes. That's why it's important to safeguard the device that your passcard is stored on. That said, passcard registrars typically provide really strong mechanisms for preventing theft, so you shouldn't run into problems.
 
-#### What is my digital passport username for?
+#### What is my passcard passname for?
 
-Your username allows anyone to easily look you up on any passport gallery.
+Your passname allows anyone to easily look you up on any passcard gallery.
 
-#### How do I verify my digital passport?
+#### How do I verify my passcard?
 
-You can verify your digital passport with the social media account verification steps. You simply (1) post, tweet, etc. a message saying that you have a given digital passport username, and then (2) include the usernames of your social media accounts in your digital passport profile. This two-way link ensures that the owner of each account is the same person - you!
+You can verify your passcard with the social media account verification steps. You simply (1) post, tweet, etc. a message saying that you have a given passcard passname, and then (2) include the usernames of your social media accounts in your passcard profile. This two-way link ensures that the owner of each account is the same person - you!
 
 #### Why do I have to post or tweet to verify my social media accounts like twitter and facebook?
 
-Verification occurs in a completely publicly audit-able way. If one were to verify an account by logging in to twitter and facebook on their digital passport provider, everyone would have to trust said passport provider. There would be no paper-trail of the verification, so users couldn't judge for themselves. When users publicly post a message saying that they own a given digital passport, though, everyone can independently verify for themselves the fact that the person owns both the twitter account and the digital passport.
+Verification occurs in a completely publicly audit-able way. If one were to verify an account by logging in to twitter and facebook on their passcard registrar, everyone would have to trust said passcard registrar. There would be no paper-trail of the verification, so users couldn't judge for themselves. When users publicly post a message saying that they own a given passcard, though, everyone can independently verify for themselves the fact that the person owns both the twitter account and the passcard.
 
 ### Technical Questions
 
-#### How does the blockchain validate a digital passport?
+#### How does the blockchain validate a passcard?
 
-1. A public/private keypair is allowed to register a globally unique username if it hasn't been registered before.
-2. The keypair that owns the username is uniquely allowed to associate data with it and update that data.
-3. Whoever has exclusive access to the private key is the owner of the digital passport.
+1. A public/private keypair is allowed to register a globally unique passname if it hasn't been registered before.
+2. The keypair that owns the passname is uniquely allowed to associate data with it and update that data.
+3. Whoever has exclusive access to the private key is the owner of the passcard.
 
 #### Can any blockchain be used?
 
@@ -66,7 +66,7 @@ One should build on the blockchain that everyone is building on top of. See abov
 
 #### Why doesn't the protocol require PGP keys for each user?
 
-The cryptographic "owner" (or custodian) of a digital passport/username/identity is an ECDSA keypair.
+The cryptographic "owner" (or custodian) of a passcard/passname/identity is an ECDSA keypair.
 
 Because all identities have a keypair, PGP keys are not required for strong cryptographic identity.
 
@@ -78,7 +78,7 @@ All updates are signed with the cryptographic owner's ECDSA key. Thus, PGP signa
 
 This is optional, but only may provide a modest increase in security and greatly increases the complexity.
 
-The social account needs to be two-way linked to the username, not the PGP key.
+The social account needs to be two-way linked to the passname, not the PGP key.
 
 #### Why don't you include the transaction hash/ID of the registration in the social account verification messages?
 
@@ -122,9 +122,9 @@ Unfortunately, it's not possible to do this in a publicly audit-able way. Yes, c
 
 #### Isn't it bad for privacy to support static bitcoin addresses for payments?
 
-#### Isn't username squatting going to be a big problem?
+#### Isn't passname/username squatting going to be a big problem?
 
-While squatting is annoying, we don't see it as a roadblock. There are hundreds of millions of accounts on twitter and twitter functions perfectly fine with such a high number of registered usernames. You'd be surprised by how many possible usernames there are and how creative people can get. Yes, most users will miss out on their first name, but they should still be able to find a name that they like.
+While squatting is annoying, we don't see it as a roadblock. There are hundreds of millions of accounts on twitter and twitter functions perfectly fine with such a high number of registered usernames. You'd be surprised by how many possible passnames there are and how creative people can get. Yes, most users will miss out on their first name, but they should still be able to find a name that they like.
 
 #### Can I contribute?
 
