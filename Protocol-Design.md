@@ -6,7 +6,7 @@ In the middle is the blockchain name system resolution, which is responsible for
 
 At the top is the passcard identity layer. Passcards refer to user identities and how they are represented, whether that be visually or in raw data format.
 
-![Blockchain Name System - BNS](https://raw.githubusercontent.com/namesystem/namesystem/master/images/blockchain-name-system-bns-diagram-1.png "Blockchain Name System, diagram-1")
+![Blockchain Name System - BNS](https://raw.githubusercontent.com/namesystem/namesystem/master/images/blockchain-name-system-1.png "Blockchain Name System, v1.0")
 <figcaption>
-    Blockchain Name System, diagram-1
+    Blockchain Name System, v1.0
 </figcaption>
