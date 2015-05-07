@@ -8,14 +8,11 @@ At the top is the passcard identity layer. Passcards refer to user identities an
 
 
 <figure>
-    <a href="../images/filename">
-       <img src="../images/filename" alt="Caption to image">
-    </a>
+    ![blockchain name system bns](https://raw.githubusercontent.com/namesystem/namesystem/master/images/blockchain-name-system-bns-diagram-1.png)
 <figcaption>
-    Caption to image
+    Blockchain Name System Diagram-1
 </figcaption>
 </figure>
 
-![blockchain name system bns](https://raw.githubusercontent.com/namesystem/namesystem/master/images/blockchain-name-system-bns-diagram-1.png)
 
-Blockchain Name System Diagram-1
+
