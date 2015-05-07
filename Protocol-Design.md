@@ -8,4 +8,4 @@ At the top is the passcard identity layer. Passcards refer to user identities an
 
 ![blockchain name system bns](https://raw.githubusercontent.com/namesystem/namesystem/master/images/blockchain-name-system-bns-diagram-1.png)
 
-Protocol Layers Diagram
+Blockchain Name System Diagram-1
