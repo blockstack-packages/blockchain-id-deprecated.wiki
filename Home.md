@@ -14,7 +14,7 @@ Great, now your passcard is ready. You can use it to login to applications, and 
 
 ### Security
 
-When you sign up for a passcard, your registrar will give you a secret key. So long as you keep that key safe and prevent others from getting to it, your passcard will be secure and nobody will be able to impersonate you or steal your data.
+When you sign up for a passcard, your registrar will help you create a secret key. So long as you keep that key safe and prevent others from getting to it, your passcard will be secure and nobody will be able to impersonate you or steal your data.
 
 Don't worry though! Your registrar will do the hard work of keeping your key safe so that you never have to worry about it. In fact, many registrars will store your keys across your mobile and desktop devices so that even they can't get to your passcard or tamper with the data. These registrars are the most secure and trustworthy, so go with them if you can.
 
