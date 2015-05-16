@@ -1,4 +1,4 @@
-## Openname Wiki
+## Blockchain Name System Wiki
 
 * [[Home]]
 * [[Protocol Design]]
