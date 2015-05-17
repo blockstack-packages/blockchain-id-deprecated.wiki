@@ -8,8 +8,8 @@
 * Identities for People
   * [[Passcards]]
   * [[Usernames]]
-  * [[Passcard Schema v2]] (current)
-  * [[Passcard Schema v3]] (future)
+  * [[Passcard Schema v2]]
+  * [[Passcard Schema v3]]
   * [[Verifications]]
   * [[Authentication]]
   * [[Web of Trust]]
