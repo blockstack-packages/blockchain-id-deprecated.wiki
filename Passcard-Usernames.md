@@ -1,4 +1,4 @@
-Passcard usernames are also known as *passnames*.
+Passcard usernames are also known as **passnames**.
 
 #### Passname restrictions
 
