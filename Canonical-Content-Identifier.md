@@ -1,0 +1,1 @@
+The full writeup on Canonical Content Identifiers can be found [here](https://github.com/mine-code/canonical-content-registry).
