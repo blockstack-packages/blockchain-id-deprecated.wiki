@@ -1,4 +1,6 @@
-#### Username restrictions
+Passcard usernames are also known as passnames.
+
+#### Passname restrictions
 
 + only lowercase letters, numbers, and underscores
 + max length: 60 characters
