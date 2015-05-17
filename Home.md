@@ -6,7 +6,7 @@ The Blockchain Name System (BNS), formerly known as Openname, is very similar to
 
 The Blockchain Name System is composed of several layers. At the bottom, raw data is stored in a decentralized (most likely blockchain-based) key-value store like Namecoin or Blockstore. In the middle layer, resolvers read, interpret, and verify the data from the datastore and make it readily accessible to services. In the top layer, services grab data from resolvers and present it to the end user.
 
-![Blockchain Name System Layers](/images/blockchain-name-system-1.png)
+![Blockchain Name System Layers](https://raw.githubusercontent.com/namesystem/namesystem/layout/images/blockchain-name-system-1.png)
 
 ### Entry Types
 
