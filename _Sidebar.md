@@ -1,7 +1,6 @@
 ## Blockchain Name System Wiki
 
 * [[Home]]
-* [[Protocol Design]]
 * Blockchains
   * [[Namecoin]]
   * [[Blockstore]]
