@@ -7,7 +7,7 @@
   * [[Blockstore]]
 * Identities for People
   * [[Passcards]]
-  * [[Usernames]]
+  * [[Passcard Usernames]]
   * [[Passcard Schema v2]]
   * [[Passcard Schema v3]]
   * [[Verifications]]
