@@ -24,5 +24,5 @@ If there's an identity type that you'd like to see added to the Blockchain Name 
 
 ### Specifications
 
-+ [Passcards](/Passcards) (identities for people)
-+ [Canonical Content Identifiers](/CCI) (identities for digital media)
++ [Passcards](../Passcards) (identities for people)
++ [Canonical Content Identifiers](../CCI) (identities for digital media)
