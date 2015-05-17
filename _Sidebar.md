@@ -2,18 +2,20 @@
 
 * [[Home]]
 * [[Protocol Design]]
-* [[Usernames]]
-* Data Schema
-  * [[User Profiles v2]] (current)
-  * [[User Profiles v3]] (future)
-* [[Verifications]]
 * Blockchains
   * [[Namecoin]]
   * [[Blockstore]]
-* [[FAQ]]
-* Proposals
+* Identities for People
+  * [[Passcards]]
+  * [[Usernames]]
+  * [[Schema v2]] (current)
+  * [[Schema v3]] (future)
+  * [[Verifications]]
   * [[Authentication]]
   * [[Web of Trust]]
+* Identities for Digital Media
+  * [[Canonical Content Identifiers]]
+* [[FAQ]]
 * Get Involved
   * [[App Builders]]
   * [[Protocol Contributors]]
