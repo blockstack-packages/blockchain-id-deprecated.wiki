@@ -16,15 +16,13 @@ Entries in the Blockchain Name System each have:
 1. a globally unique identifier
 1. a data container for storing descriptive information
 
-Each entry type has it's own namespace in the key-value store and has its own set of specifications for how to format data. Some example entry types are:
-
-+ people
-+ artwork
-+ businesses
-+ websites
-+ physical products
-+ places
+Each entry type has it's own namespace in the key-value store and has its own set of specifications for how to format data. Some example entry types are people, businesses, digital media, websites, physical products, and places.
 
 Each entry type may also have it's own terminology. For example, user identities on the system are called passcards. In addition, their unique identifiers are referred to as usernames and the data containers store descriptive information about the person (specifications for formatting this data can be found in the wiki).
 
 If there's an identity type that you'd like to see added to the Blockchain Name System, simply propose it in the issues and start a discussion about it. Once the community approves it and there are specifications established for the type, it can be added to the wiki.
+
+### Specifications
+
++ [Passcards](/Passcards) (identities for people)
++ [Canonical Content Identifiers](/CCI) (identities for digital media)
