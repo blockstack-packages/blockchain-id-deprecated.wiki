@@ -122,6 +122,8 @@ Unfortunately, it's not possible to do this in a publicly audit-able way. Yes, c
 
 #### Isn't it bad for privacy to support static bitcoin addresses for payments?
 
+Yes, although non-static addresses do come with their own challenges. Services are beginning to support non-static addresses, like hierarchical deterministic wallets and stealth addresses, so look out for updates from them.
+
 #### Isn't passname/username squatting going to be a big problem?
 
 While squatting is annoying, we don't see it as a roadblock. There are hundreds of millions of accounts on twitter and twitter functions perfectly fine with such a high number of registered usernames. You'd be surprised by how many possible passnames there are and how creative people can get. Yes, most users will miss out on their first name, but they should still be able to find a name that they like.
