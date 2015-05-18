@@ -1,7 +1,7 @@
 ## Blockchain Name System Wiki
 
 * [[Home]]
-* [[Blockchains]]
+* [[Blockchain Datastores]]
   * [[Namecoin]]
   * [[Blockstore]]
 * Identities for People
