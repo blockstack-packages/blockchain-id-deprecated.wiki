@@ -12,9 +12,10 @@
   * [[Verifications]]
   * [[Authentication]]
   * [[Web of Trust]]
+  * [[Passcard FAQ]]
 * Identities for Digital Media
   * [[Canonical Content Identifiers]]
-* [[FAQ]]
+* [[Name System FAQ]]
 * Get Involved
   * [[App Builders]]
   * [[Protocol Contributors]]
