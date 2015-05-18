@@ -1,7 +1,7 @@
 ## Blockchain Name System Wiki
 
 * [[Home]]
-* Blockchains
+* [[Blockchains]]
   * [[Namecoin]]
   * [[Blockstore]]
 * Identities for People
@@ -15,7 +15,7 @@
   * [[Passcard FAQ]]
 * Identities for Digital Media
   * [[Canonical Content Identifiers]]
-* [[Name System FAQ]]
+* [[Blockchain Name System FAQ]]
 * Get Involved
   * [[App Builders]]
   * [[Protocol Contributors]]
