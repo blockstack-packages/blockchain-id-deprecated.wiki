@@ -9,6 +9,7 @@
   * [[Passcard Usernames]]
   * [[Passcard Schema v2]]
   * [[Passcard Schema v3]]
+  * [[Passcards on Namecoin]]
   * [[Verifications]]
   * [[Authentication]]
   * [[Web of Trust]]
