@@ -1,4 +1,4 @@
-## Blockchain Name System Wiki
+## Blockstack Wiki
 
 * [[Home]]
 * [[Blockchain Datastores]]
