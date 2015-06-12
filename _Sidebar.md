@@ -16,7 +16,7 @@
   * [[Passcard FAQ]]
 * Identities for Digital Media
   * [[Canonical Content Identifiers]]
-* [[Blockchain Name System FAQ]]
+* [[General FAQ]]
 * Get Involved
   * [[App Builders]]
   * [[Protocol Contributors]]
