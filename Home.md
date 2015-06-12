@@ -4,7 +4,7 @@ The various components include data storage, secure naming, authentication, user
 
 This stack is completely decentralized and only uses open source software. For more information, visit the wiki.
 
-Blockstack includes blockchain naming, formerly known as Openname, which very similar to the Domain Name System (DNS), but differs in that it gives stronger guarantees on ownership and security, has no trusted parties or "root servers", and is completely decentralized.
+Blockstack includes the blockchain name system, formerly known as Openname, which very similar to the Domain Name System (DNS), but differs in that it gives stronger guarantees on ownership and security, has no trusted parties or "root servers", and is completely decentralized.
 
 ### Blockchain Name System Protocol Layers
 
