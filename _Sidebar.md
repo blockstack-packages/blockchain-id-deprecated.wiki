@@ -8,7 +8,6 @@
   * [[Passcards]]
   * [[Passcard Usernames]]
   * [[Passcard Schema v2]]
-  * [[Passcard Schema v3]]
   * [[Passcards on Namecoin]]
   * [[Verifications]]
   * [[Authentication]]
@@ -20,3 +19,6 @@
 * Get Involved
   * [[App Builders]]
   * [[Protocol Contributors]]
+* Drafts
+  * [[Passcard Schema v3]]
+  * [[Meta Resolvers]]
