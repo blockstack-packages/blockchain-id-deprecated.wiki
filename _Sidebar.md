@@ -21,4 +21,4 @@
   * [[Protocol Contributors]]
 * Drafts
   * [[Passcard Schema v3]]
-  * [[Meta Resolvers]]
+  * [[Resolvers]]
