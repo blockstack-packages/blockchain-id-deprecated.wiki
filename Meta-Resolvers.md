@@ -1,5 +1,3 @@
-# Resolvers (DRAFT)
-
 ***Warning: This document is currently in DRAFT status and therefore may change rapidly and significantly. Do not build production-ready apps based on it yet!***
 
 Resolvers return blockchain data via multiple protocols. Currently, two protocols are defined the spec: __HTTP(S)__ (as a RESTful API), and __DNS__.
