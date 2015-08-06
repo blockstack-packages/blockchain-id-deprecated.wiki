@@ -34,5 +34,5 @@ If there's an identity type that you'd like to see added to blockchain ID, simpl
 
 ### Specifications
 
-+ [Blockchain IDs](Blockchain IDs) (identities for people)
++ [Blockchain ID](Blockchain-ID) (identities for people)
 + [Canonical Content Identifiers](Canonical-Content-Identifiers) (identities for digital media)
