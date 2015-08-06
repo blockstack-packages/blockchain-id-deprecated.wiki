@@ -1,6 +1,4 @@
-Passcard usernames are also known as **passnames**.
-
-#### Passname restrictions
+#### Blockchain ID restrictions
 
 + only lowercase letters, numbers, and underscores
 + max length: 60 characters
