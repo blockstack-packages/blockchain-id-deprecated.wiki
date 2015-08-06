@@ -51,7 +51,7 @@ Alice is presented with a challenge message to sign. She signs it in her bitcoin
 
 1. the protected app reviews the signed auth response and determines the public key of the signer
 1. the protected app looks up the username of the original user that attempted to log in and checks to make sure that the public key of the signing keypair is one of the user's authorized keys
-1. the protected app briefly displays the user's digital passport to demonstrate to the user that he/she was properly authenticated and the app knows who he/she is
+1. the protected app briefly displays the user's blockchain ID to demonstrate to the user that he/she was properly authenticated and the app knows who he/she is
 1. the protected app logs the user in
 
 ### Auth Request Format
@@ -62,10 +62,10 @@ The protected app produces and signs an auth request message, then dispatches it
 
 + host name (app domain)
 + response URI
-+ user passname
++ user blockchain ID
 + signature
 
-*Note: The user passname is included to communicate the app's intent/request to login a particular user. Keep in mind that some auth apps may have multiple identities.*
+*Note: The user blockchain ID is included to communicate the app's intent/request to login a particular user. Keep in mind that some auth apps may have multiple identities.*
 
 ##### Auth request optional info:
 
@@ -75,17 +75,17 @@ The protected app produces and signs an auth request message, then dispatches it
 ##### Example
 
 ```
-digitalpassport://?hostname=&responseURI=&userPassname=&appName=&appImageURI=&signature=
+blockchainID://?hostname=&responseURI=&userBlockchainID=&appName=&appImageURI=&signature=
 ```
 
 ##### Alternative request format
 
-Instead of providing an hostname, response URI, app name and app image URI, an app can provide an app passname, which the client can then use to lookup information about the app in the blockchain. This ensures that a given app has a consistent identity and doesn't try to send different information to different users. It also allows apps to verify domains, Twitter accounts, and Facebook accounts to provide additional trust.
+Instead of providing an hostname, response URI, app name and app image URI, an app can provide an app blockchain ID, which the client can then use to lookup information about the app in the blockchain. This ensures that a given app has a consistent identity and doesn't try to send different information to different users. It also allows apps to verify domains, Twitter accounts, and Facebook accounts to provide additional trust.
 
 ##### Example
 
 ```
-digitalpassport://?appPassname=&userPassname=&signature=
+blockchainID://?appBlockchainID=&userBlockchainID=&signature=
 ```
 
 ### Auth Response Format
