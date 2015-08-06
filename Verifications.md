@@ -1,10 +1,10 @@
 ### Identity Verifications
 
-You can verify another identity and link it to your digital passport by producing a message with that identity and making it publicly available.
+You can verify another identity and link it to your blockchain ID by producing a message with that identity and making it publicly available.
 
 ##### Verification Message Format
 
-<pre>Verifying I am +naval on my digital passport.</pre>
+<pre>Verifying I am +naval on my blockchain ID.</pre>
 
 ### Social Media Account Verifications
 
@@ -20,7 +20,7 @@ From this, we can conclude that the person in possession of the social media acc
 
 ### Domain Verifications
 
-To verify a domain, link to your domain from your digital passport and include the verification message in either:
+To verify a domain, link to your domain from your blockchain ID and include the verification message in either:
 
 1. a TXT entry in your DNS records
 1. a file in the root directory of your site
@@ -29,8 +29,8 @@ To verify a domain, link to your domain from your digital passport and include t
 
 ##### PGP Key Verifications
 
-To verify a PGP key, sign the verification message with your PGP key and link to it from your digital passport.
+To verify a PGP key, sign the verification message with your PGP key and link to it from your blockchain ID.
 
 ##### Bitcoin Address Verifications
 
-To verify a Bitcoin address key, sign the verification message with your Bitcoin address's public key and link to it from your digital passport.
+To verify a Bitcoin address key, sign the verification message with your Bitcoin address's public key and link to it from your blockchain ID.
