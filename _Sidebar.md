@@ -6,7 +6,7 @@
   * [[Blockstore]]
 * Identities for People
   * [[Blockchain ID]]
-  * [[Blockchain ID format]]
+  * [[Blockchain ID Format]]
   * [[Passcard Schema v2]]
   * [[Passcards on Namecoin]]
   * [[Verifications]]
