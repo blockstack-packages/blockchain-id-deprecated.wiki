@@ -1,6 +1,6 @@
 ### Repos to Contribute to
 
-+ https://github.com/namesystem/namesystem
++ https://github.com/blockstack/blockstack
 + https://github.com/namesystem/blockstore
-+ https://github.com/namesystem/resolver
-+ https://github.com/namesystem/gallery
++ https://github.com/blockstack/resolver
++ https://github.com/blockstack/gallery
