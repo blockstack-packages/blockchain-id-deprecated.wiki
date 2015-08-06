@@ -5,7 +5,7 @@
   * [[Namecoin]]
   * [[Blockstore]]
 * Identities for People
-  * [[Passcards]]
+  * [[Blockchain ID]]
   * [[Passcard Usernames]]
   * [[Passcard Schema v2]]
   * [[Passcards on Namecoin]]
