@@ -12,7 +12,7 @@
   * [[Verification]]
   * [[Authentication]]
   * [[Web of Trust]]
-  * [[Passcard FAQ]]
+  * [[Blockchain ID FAQ]]
 * Identities for Digital Media
   * [[Canonical Content Identifiers]]
 * [[General FAQ]]
