@@ -20,5 +20,5 @@
   * [[App Builders]]
   * [[Protocol Contributors]]
 * Drafts
-  * [[Passcard Schema v3]]
+  * [[Blockchain ID Schema v3]]
   * [[Resolvers]]
