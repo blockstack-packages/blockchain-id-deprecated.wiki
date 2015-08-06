@@ -8,7 +8,7 @@
   * [[Blockchain ID]]
   * [[Blockchain ID Format]]
   * [[Blockchain ID Schema v2]]
-  * [[Passcards on Namecoin]]
+  * [[Blockchain ID on Namecoin]]
   * [[Verifications]]
   * [[Authentication]]
   * [[Web of Trust]]
