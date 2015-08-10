@@ -2,7 +2,7 @@
 
 #### What is a blockchain ID?
 
-Your blockchain Id is your digital self and a new form of secure, convenient identification.
+Your blockchain ID is your digital self and a new form of secure, convenient identification.
 
 #### How is a blockchain ID registered?
 
@@ -10,7 +10,7 @@ First, you go to a blockchain ID provider and sign up. Next, you fill out the in
 
 #### What are blockchain ID registrars?
 
-Passcard registrars are services that help users register a blockchain ID.
+Blockchain ID registrars are services that help users register a blockchain ID. Registrars don't have any control over your ID. They simply register it on the blockchain on your behalf and then transfer the ownership to you.
 
 #### Where is a blockchain ID stored?
 
