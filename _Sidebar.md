@@ -4,7 +4,7 @@
 * [[Blockchain Datastores]]
   * [[Namecoin]]
   * [[Blockstore]]
-* Identities for People
+* Blockchain identity
   * [[Blockchain ID]]
   * [[Blockchain ID Format]]
   * [[Blockchain ID Schema v2]]
@@ -13,7 +13,6 @@
   * [[Authentication]]
   * [[Web of Trust]]
   * [[Blockchain ID FAQ]]
-* Identities for Digital Media
   * [[Canonical Content Identifiers]]
 * [[General FAQ]]
 * Get Involved
