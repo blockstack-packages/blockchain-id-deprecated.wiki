@@ -10,7 +10,8 @@
   * [[Blockchain ID Schema v2]]
   * [[Blockchain ID on Namecoin]]
   * [[Verification]]
-  * [[Authentication]]
+  * [[Blockchain ID Auth]]
+  * [[Authentication]] (old)
   * [[Web of Trust]]
   * [[Blockchain ID FAQ]]
   * [[Canonical Content Identifiers]]
