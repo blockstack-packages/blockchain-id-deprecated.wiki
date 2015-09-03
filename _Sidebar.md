@@ -1,5 +1,5 @@
 ## Blockstack Wiki
-![Blockstack Logo](https://github.com/blockstack/press-kit/web-rgb/png/bs-rgb-space-border-121x73.png "Blockstack RGB Space Border Logo")
+![Blockstack Logo](https://raw.githubusercontent.com/blockstack/press-kit/master/logo/web-rgb/png/bs-rgb-space-border-300x181.png "Blockstack RGB Space Border Logo")
 
 * [[Home]]
 * [[Blockchain Datastores]]
