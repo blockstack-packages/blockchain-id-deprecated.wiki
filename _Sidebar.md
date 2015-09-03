@@ -1,4 +1,5 @@
 ## Blockstack Wiki
+![Blockstack Logo](https://github.com/blockstack.png "Blockstack Logo")
 
 * [[Home]]
 * [[Blockchain Datastores]]
