@@ -1,4 +1,4 @@
-![Blockstack Logo](https://raw.githubusercontent.com/blockstack/press-kit/master/logo/web-rgb/png/bid-rgb-space-300x181.png "Blockstack Logo")
+![Blockstack Logo](https://raw.githubusercontent.com/blockstack/blockchain-id/master/images/blockchain-id-logo.png "Blockstack Logo")
 
 * [[Home]]
 * [[Blockchain Datastores]]
