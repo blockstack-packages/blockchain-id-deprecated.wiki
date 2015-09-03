@@ -12,7 +12,7 @@ Step 2. Create your blockchain ID profile. Add any information that you are comf
 
 Step 3. Link your blockchain ID and social media profiles together so others can verify that your blockchain ID is really you.
 
-Done! You can now share your blockchain ID on your website, social media profiles, and business cards so people can easily find you online. You can also use you blockchain ID to log in to applications that support [blockchain authentication](https://github.com/blockstack/blockchain-id/wiki/Blockchain-ID-Auth).
+Done! You can now share your blockchain ID on your website, social media profiles, and business cards so people can easily find you online. You can also use your blockchain ID to log in to applications that support [blockchain authentication](https://github.com/blockstack/blockchain-id/wiki/Blockchain-ID-Auth).
 
 ### Blockchain ID Security
 
