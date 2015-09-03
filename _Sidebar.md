@@ -12,7 +12,6 @@
   * [[Blockchain ID on Namecoin]]
   * [[Verification]]
   * [[Blockchain ID Auth]]
-  * [[Authentication]] (old)
   * [[Web of Trust]]
   * [[Blockchain ID FAQ]]
   * [[Canonical Content Identifiers]]
@@ -23,3 +22,4 @@
 * Drafts
   * [[Blockchain ID Schema v3]]
   * [[Resolvers]]
+  * [[Authentication]] (old)
