@@ -6,7 +6,6 @@
   * [[Namecoin]]
   * [[Blockstore]]
 * Blockchain identity
-  * [[Blockchain ID]]
   * [[Blockchain ID Format]]
   * [[Blockchain ID Schema v2]]
   * [[Blockchain ID on Namecoin]]
