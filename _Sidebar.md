@@ -1,4 +1,3 @@
-## Blockstack Wiki
 ![Blockstack Logo](https://raw.githubusercontent.com/blockstack/blockchain-id/master/images/blockchain-id-logo.png "Blockstack Logo")
 
 * [[Home]]
