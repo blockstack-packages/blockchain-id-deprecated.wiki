@@ -6,7 +6,7 @@ With a blockchain ID, users have more control over their online identity and per
 
 ### Getting Started
 
-Step 1. Use a blockchain ID application to register a unique name on the blockchain.
+Step 1. Use a blockchain ID application or registrar to register a unique name on the blockchain.
 
 Step 2. Create your blockchain ID profile. Add any information that you are comfortable with putting online.
 
