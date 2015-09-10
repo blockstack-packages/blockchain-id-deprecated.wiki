@@ -1,3 +1,18 @@
+## Overview
+
+1. the app creates a signed authentication request and delivers it to the user
+1. the user's client verifies the authenticity of the request
+1. the user's client compiles information for an authentication response
+    1. it grabs the challenge inside of the request
+    1. it looks at the permissions and pulls together the necessary data to deliver
+1. the user's client creates a signed authentication response with the compiled information
+1. the user's client sends a message to the app's server with both the app-produced authentication request and the user-produced authentication response
+1. the app looks at the request and response and performs a few checks
+    1. "hey, this auth request was really signed by me"
+    1. "hey, this auth response was really signed by the user who claims to have produced the token"
+    1. "hey, the request and response have the same challenge"
+1. the app logs the user in
+
 ## Auth Requests
 
 ### Request Format
