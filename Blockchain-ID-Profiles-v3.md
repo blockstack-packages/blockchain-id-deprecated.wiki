@@ -39,7 +39,7 @@
 ```json
 {
     "@type": "Person",
-    "birthDate": "1990-05-19"
+    "birthDate": "1990-05-19",
     "address": {
         "@type": "PostalAddress",
         "streetAddress": "70 E 12th St",
