@@ -25,9 +25,9 @@ Optional software that can be used for building blockchain ID services includes:
 - Human-readable cryptocurrency addresses  
 - Infrastructure for the Internet of Things  
 - Streamline KYC/AML compliance  
-- Replace the Domain Name System  
-- Replace Certificate Authorities  
-- Replace insecure identifiers e.g. Social Security Numbers  
+- Alternative to the Domain Name System  
+- Alternative to Certificate Authorities  
+- Alternative to insecure identifiers e.g. Social Security Numbers  
 
 ### More Information  
 
