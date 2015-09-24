@@ -30,13 +30,11 @@
     }],
     "payments": [{
         "@type": "PaymentMethod",
-        "currency": "bitcoin",
-        "method": "address",
+        "method": ["cryptocurrency", "bitcoin", "standard"],
         "address": "1EEwLZVZMc2EhMf3LXDARbp4mA3qAwhBxu"
     }, {
         "@type": "PaymentMethod",
-        "currency": "bitcoin",
-        "method": "bip32",
+        "method": ["cryptocurrency", "bitcoin", "bip32-derivation"],
         "publicKeychain": "xpub661MyMwAqRbcFQVrQr4Q4kPjaP4JjWaf39fBVKjPdK6oGBayE46GAmKzo5UDPQdLSM9DufZiP8eauy56XNuHicBySvZp7J5wsyQVpi2axzZ"
     }]
 }
