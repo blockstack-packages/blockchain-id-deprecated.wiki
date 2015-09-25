@@ -72,7 +72,7 @@
     "@type": "Person",
     "knows": [{
         "@type": "Person",
-        "url": "id://muneeb.person"
+        "url": "id://muneeb.id"
     }]
 }
 ```
