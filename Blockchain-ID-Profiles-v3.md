@@ -69,6 +69,10 @@
 
 ```
 {
-    "@type": "Person"
+    "@type": "Person",
+    "knows": [{
+        "@type": "Person",
+        "url": "id://muneeb.person"
+    }]
 }
 ```
