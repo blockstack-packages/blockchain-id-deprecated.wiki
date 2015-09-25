@@ -10,15 +10,19 @@
         "service": "twitter",
         "username": "ryaneshea"
     }, {
+        "@type": "Account",
         "service": "facebook",
         "username": "ryaneshea"
     }, {
+        "@type": "Account",
         "service": "github",
         "username": "shea256"
     }, {
+        "@type": "Account",
         "service": "linkedin",
         "username": "ryaneshea"
     }, {
+        "@type": "Account",
         "service": "skype",
         "username": "ryaneshea"
     }],
@@ -27,9 +31,11 @@
         "url": "http://shea.io"
     }],
     "image": [{
+        "@type": "ImageObject",
         "name": "avatar",
         "contentUrl": "https://s3.amazonaws.com/kd4/ryan"
     }, {
+        "@type": "ImageObject",
         "name": "background",
         "contentUrl": "https://s3.amazonaws.com/dx3/ryan"
     }],
