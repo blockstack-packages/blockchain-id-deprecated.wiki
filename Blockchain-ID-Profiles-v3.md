@@ -5,7 +5,8 @@
     "givenName": "Ryan",
     "familyName": "Shea",
     "description": "Co-founder of Onename",
-    "accounts": [{
+    "account": [{
+        "@type": "Account",
         "service": "twitter",
         "username": "ryaneshea"
     }, {
@@ -17,18 +18,22 @@
     }, {
         "service": "linkedin",
         "username": "ryaneshea"
-    }],
-    "sites": [{
-        "domain": "shea.io"
-    }],
-    "photos": [{
-        "role": "avatar",
-        "url": "https://s3.amazonaws.com/kd4/ryan"
     }, {
-        "role": "background",
-        "url": "https://s3.amazonaws.com/dx3/ryan"
+        "service": "skype",
+        "username": "ryaneshea"
     }],
-    "payments": [{
+    "site": [{
+        "@type": "WebSite",
+        "url": "http://shea.io"
+    }],
+    "image": [{
+        "name": "avatar",
+        "contentUrl": "https://s3.amazonaws.com/kd4/ryan"
+    }, {
+        "name": "background",
+        "contentUrl": "https://s3.amazonaws.com/dx3/ryan"
+    }],
+    "payment": [{
         "@type": "PaymentMethod",
         "method": ["cryptocurrency", "bitcoin", "standard"],
         "address": "1EEwLZVZMc2EhMf3LXDARbp4mA3qAwhBxu"
@@ -53,5 +58,11 @@
     },
     "email": "ryan@shea.io",
     "taxID": "000-00-0000"
+}
+```
+
+```
+{
+    "@type": "Person"
 }
 ```
