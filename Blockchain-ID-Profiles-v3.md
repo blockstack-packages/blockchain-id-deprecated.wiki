@@ -67,7 +67,7 @@
 }
 ```
 
-```
+```json
 {
     "@type": "Person",
     "knows": [{
