@@ -26,7 +26,7 @@
         "service": "skype",
         "username": "ryaneshea"
     }],
-    "site": [{
+    "website": [{
         "@type": "WebSite",
         "url": "http://shea.io"
     }],
