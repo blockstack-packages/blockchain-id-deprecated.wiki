@@ -2,8 +2,8 @@
 
 * [[Home]]
 * [[Blockchain Datastores]]
-  * [[Namecoin]]
   * [[Blockstore]]
+  * [[Namecoin]]
 * Blockchain identity
   * [[Blockchain ID Format]]
   * [[Blockchain ID Schema v2]]
