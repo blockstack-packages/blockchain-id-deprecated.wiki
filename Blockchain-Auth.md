@@ -127,3 +127,8 @@ The public keychain is verified against the chain path and public key in the fol
 1. the chain path is split up into 8 32-bit pieces, which are each modded with 2^31, yielding 8 31-bit "chain steps"
 2. each chain step is used in succession to produce a child key from the previous parent key until a final child key (aka "ancestor" key) is produced
 3. the ancestor key is checked for equality with the public key of the signer
+
+## Code
+- [Blockchain Auth library, written in node.js](https://github.com/blockstack/blockchain-auth-js)  
+- [Blockchain Auth library, written in python](https://github.com/blockstack/blockchain-auth-python)  
+- [Agent for logging into websites with Blockchain Auth](https://github.com/blockstack/blockchain-auth-agent)  
