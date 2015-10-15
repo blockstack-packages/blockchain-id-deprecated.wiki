@@ -1,4 +1,4 @@
-#### Blockchain ID restrictions
+#### Name restrictions
 
 + only lowercase letters, numbers, and underscores
 + max length: 60 characters
