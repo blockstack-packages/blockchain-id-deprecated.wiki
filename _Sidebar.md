@@ -3,21 +3,17 @@
 * [[Home]]
 * [[Blockchain Datastores]]
   * [[Blockstore]]
-  * [[Namecoin]]
 * Blockchain identity
   * [[Blockchain ID Format]]
   * [[Blockchain ID Schema v2]]
   * [[Blockchain ID Schema v3]]
-  * [[Blockchain ID on Namecoin]]
   * [[Verification]]
   * [[Blockchain Auth]]
   * [[Web of Trust]]
   * [[Blockchain ID FAQ]]
   * [[Canonical Content Identifiers]]
-* [[General FAQ]]
 * Get Involved
   * [[App Builders]]
   * [[Protocol Contributors]]
 * Drafts
   * [[Resolvers]]
-  * [[Authentication]] (old)
