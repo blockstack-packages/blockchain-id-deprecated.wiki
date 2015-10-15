@@ -4,9 +4,9 @@
 * [[Blockchain Datastores]]
   * [[Blockstore]]
 * Blockchain identity
-  * [[Blockchain ID Format]]
-  * [[Blockchain ID Schema v2]]
-  * [[Blockchain ID Schema v3]]
+  * [[Names]]
+  * [[Profile Schema v2]]
+  * [[Profile Schema v3]]
   * [[Verification]]
   * [[Blockchain Auth]]
   * [[Web of Trust]]
