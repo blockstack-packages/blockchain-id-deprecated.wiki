@@ -18,6 +18,6 @@
   * [[App Builders]]
   * [[Protocol Contributors]]
 * Drafts
-  * [[Blockchain ID Schema v3]]
   * [[Resolvers]]
+  * [[Blockchain ID Schema v3]] (old)
   * [[Authentication]] (old)
