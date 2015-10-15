@@ -7,6 +7,7 @@
 * Blockchain identity
   * [[Blockchain ID Format]]
   * [[Blockchain ID Schema v2]]
+  * [[Blockchain ID Schema v3]]
   * [[Blockchain ID on Namecoin]]
   * [[Verification]]
   * [[Blockchain Auth]]
@@ -19,5 +20,4 @@
   * [[Protocol Contributors]]
 * Drafts
   * [[Resolvers]]
-  * [[Blockchain ID Schema v3]] (old)
   * [[Authentication]] (old)
