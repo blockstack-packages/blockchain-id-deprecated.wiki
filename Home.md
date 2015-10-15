@@ -1,3 +1,3 @@
 A blockchain ID is a unique identifier that is secured by a [blockchain](https://en.wikipedia.org/wiki/Block_chain_(database)). Blockchain IDs are simultaneously secure, human-meaningful, and decentralized, thereby overcoming [Zooko's triangle](https://en.wikipedia.org/wiki/Zooko%27s_triangle). Users can cryptographically link their blockchain ID to a profile containing arbitrary information e.g. name, biography, website link, public key, and social graph, by associating a hash of the profile with the ID registered on the blockchain. Blockchain IDs work with [Blockchain Auth](https://github.com/blockstack/blockchain-id/wiki/Blockchain-Auth) to eliminate passwords and third parties from the user authentication flow of websites and applications, creating a decentralized Single Sign On system.
 
-Read more in the pages in the sidebar to the right >
+Read more in the pages in the sidebar to the right.
