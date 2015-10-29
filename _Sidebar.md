@@ -15,3 +15,4 @@
 * [[Protocol Contributors]]
 * Drafts
   * [[Resolvers]]
+  * [[Blockchain ID Wikipedia]]
