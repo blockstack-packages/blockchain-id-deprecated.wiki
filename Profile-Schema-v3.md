@@ -19,7 +19,7 @@ Profile schema is taken from schema.org. The schema for a person record can be f
 }
 ```
 
-[<img src="https://github.com/blockstack/blockchain-id-js/blob/master/docs/button-profile.png" width="200">](https://github.com/blockstack/blockchain-id-js/blob/master/docs/profile.md)
+[<img src="https://github.com/blockstack/blockchain-id-js/blob/master/docs/button-profile.png" width="200">](https://github.com/blockstack/blockchain-id-js/blob/master/docs/person/profile.md)
 
 ### Profile Storage
 
@@ -68,7 +68,7 @@ The "publicKeychain" field indicates the keychain that was used to sign the toke
 }
 ```
 
-[<img src="https://github.com/blockstack/blockchain-id-js/blob/master/docs/button-zone-file.png" width="200">](https://github.com/blockstack/blockchain-id-js/blob/master/docs/zone-file.md)
+[<img src="https://github.com/blockstack/blockchain-id-js/blob/master/docs/button-zone-file.png" width="200">](https://github.com/blockstack/blockchain-id-js/blob/master/docs/person/zone-file.md)
 
 ### Token Files
 
@@ -100,7 +100,7 @@ The cool part is that the identities referenced are public keys, not usernames. 
 ]
 ```
 
-[<img src="https://github.com/blockstack/blockchain-id-js/blob/master/docs/button-token-file.png" width="200">](https://github.com/blockstack/blockchain-id-js/blob/master/docs/token-file.md)
+[<img src="https://github.com/blockstack/blockchain-id-js/blob/master/docs/button-token-file.png" width="200">](https://github.com/blockstack/blockchain-id-js/blob/master/docs/person/token-file.md)
 
 
 ## Usage
